@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.bak*
+data/*
+!data/.gitkeep
+web/
+*.pt
+*.pkl
+*.npz
+*.npy
+*.wav
+*.mp4
+*.log
+target/
+*.gguf

@@ -1,0 +1,12 @@
+{
+  "name": "sway",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Speech -> avatar motion, TypeScript runtime. Port of scripts/rt_core.py.",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  }
+}
