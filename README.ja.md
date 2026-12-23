@@ -5,7 +5,7 @@
 話している声から、アバターの動きをリアルタイムで作る小さなモデルとエンジンです。動かすのは、首・体・視線・まばたき・眉・笑顔・口です。
 オープンソースの AI VTuber を作るための部品として開発しています。出力は、名前の付いた数値のチャンネルです。
 
-- 学習済みの重み：https://huggingface.co/arklight-cc/sway-1-0.17B （商用も含めて自由に使えます。3 つの条件は、そこの LICENSE.md にあります）
+- 学習済みの重み：https://huggingface.co/arklight-cc/sway-1-0.17B （条件は、そこの LICENSE.md にあります）
 - コード：https://github.com/arklight-cc/sway-engine （このリポジトリ、AGPL-3.0-or-later）
 
 ## このリポジトリに入っているもの

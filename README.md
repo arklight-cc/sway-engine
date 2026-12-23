@@ -6,7 +6,7 @@ It is made as a part for open-source AI VTubers. The output is named numeric cha
 
 [日本語](README.ja.md)
 
-- **Weights:** https://huggingface.co/arklight-cc/sway-1-0.17B (free for any use, including commercial, with the three conditions in its LICENSE.md)
+- **Weights:** https://huggingface.co/arklight-cc/sway-1-0.17B (the terms are in its LICENSE.md)
 - **Code:** this repository, AGPL-3.0-or-later
 
 ## What is here
